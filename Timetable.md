@@ -11,4 +11,4 @@
 | 14:30   | Excel to Python - Tutorial | Pandas - ETL - Tutorial | Pandas - EDA - Tutorial | Python - Tutorial     | Linux - Tutorial       |
 | 15:00   | Break                  | Break                 | Break                  | Break                  | Break                  |
 | 15:15   | Excel to Python - Tutorial | Pandas - ETL - Tutorial | Pandas - EDA - Tutorial | Python - Tutorial     | Closing Session        |
-| 17:00   | Close of Day           | Close of Day          | Close of Day           | Close of Day           | Close of Day           |
+| 17:00   | Close of Day           | Close of Day          | Close of Day           | Close of Day           |            |
